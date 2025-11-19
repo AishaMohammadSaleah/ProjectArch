@@ -1,0 +1,14 @@
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\bin\Debug\net9.0\NewVrsion.DAL.deps.json
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\bin\Debug\net9.0\NewVrsion.DAL.runtimeconfig.json
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\bin\Debug\net9.0\NewVrsion.DAL.dll
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\bin\Debug\net9.0\NewVrsion.DAL.pdb
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.csproj.AssemblyReference.cache
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.AssemblyInfoInputs.cache
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.AssemblyInfo.cs
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.csproj.CoreCompileInputs.cache
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.dll
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\refint\NewVrsion.DAL.dll
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.pdb
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\NewVrsion.DAL.genruntimeconfig.cache
+D:\C#12\MVC\NewVrsion\NewVrsion.DAL\obj\Debug\net9.0\ref\NewVrsion.DAL.dll
